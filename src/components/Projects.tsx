@@ -28,7 +28,7 @@ export default function Projects() {
           ))}
         </div>
 
-        <p className="mt-10 text-center font-mono text-xs tracking-[0.2em] text-[#666680]">
+        <p className="mt-10 text-center font-mono text-xs tracking-[0.2em] text-[#b0b0c4]">
           Más herramientas en camino &mdash; lo que nazca en el estudio, llega acá.
         </p>
       </div>

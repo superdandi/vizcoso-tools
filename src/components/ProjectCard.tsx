@@ -83,6 +83,9 @@ export default function ProjectCard({ project }: { project: Project }) {
           style={{ textShadow: a.nameGlow }}
         >
           {project.name}
+          <span className="ml-2 align-middle font-mono text-[11px] font-normal tracking-[0.08em] text-[#b8b8cc] sm:text-xs">
+            {project.version}
+          </span>
         </h3>
         <p className="mt-1 font-heading text-base font-medium text-[#e8e8f0]">
           {project.tagline}

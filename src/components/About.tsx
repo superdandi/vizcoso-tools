@@ -14,7 +14,7 @@ export default function About() {
           </h2>
 
           <div className="mt-6 grid gap-8 md:grid-cols-[1fr_auto] md:items-end">
-            <div className="space-y-4 text-base leading-relaxed text-[#b8b8cc]">
+            <div className="space-y-4 text-base leading-relaxed text-[#d4d4e4]">
               <p>
                 <span className="text-[#e8e8f0]">Vizcoso</span> es un estudio
                 audiovisual y musical en Talca, Chile. En el día a día del estudio

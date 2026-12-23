@@ -1,6 +1,7 @@
 export type Project = {
   name: string;
   slug: string;
+  version: string;
   tagline: string;
   description: string;
   demoUrl: string;
@@ -15,6 +16,7 @@ export const projects: Project[] = [
   {
     name: "Vizcoso Studio Suite",
     slug: "studio-suite",
+    version: "v0.1.0",
     tagline: "Tu navaja suiza en la sala.",
     description:
       "Metrónomo, afinador, analizador, escalas y entrenamiento auditivo. Todo lo básico del estudio, en un solo lugar y listo en el navegador.",
@@ -28,6 +30,7 @@ export const projects: Project[] = [
   {
     name: "Vizcoso Rider",
     slug: "vizcoso-rider",
+    version: "v1.0.0",
     tagline: "El rider técnico de tu banda, sin pelear con un Word.",
     description:
       "Arma el escenario, canales y backline y compártelo claro y profesional. Pensado para bandas y técnicos que quieren llegar al show con todo ordenado.",
@@ -41,6 +44,7 @@ export const projects: Project[] = [
   {
     name: "Oscilate",
     slug: "oscilate",
+    version: "v0.1.0",
     tagline: "Mira tu sonido en tiempo real.",
     description:
       "Un osciloscopio web para ver la forma de onda y entender lo que estás escuchando. Ligero, directo y listo para usar en el navegador.",
