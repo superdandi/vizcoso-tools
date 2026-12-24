@@ -1,5 +1,4 @@
-import { projects } from "@/data/projects";
-import ProjectCard from "./ProjectCard";
+import ProjectsGrid from "./ProjectsGrid";
 
 export default function Projects() {
   return (
@@ -22,11 +21,7 @@ export default function Projects() {
           </p>
         </div>
 
-        <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-2">
-          {projects.map((project) => (
-            <ProjectCard key={project.slug} project={project} />
-          ))}
-        </div>
+        <ProjectsGrid />
 
         <p className="mt-10 text-center font-mono text-xs tracking-[0.2em] text-[#b0b0c4]">
           Más herramientas en camino &mdash; lo que nazca en el estudio, llega acá.

@@ -64,13 +64,13 @@ export const projects: Project[] = [
     tagline: "Audio del estudio, sin anuncios ni vueltas.",
     description:
       "Baja audio en MP3 320 kbps desde YouTube o Spotify, o video de YouTube con la calidad que elijas. Con metadata, carátula y varios enlaces a la vez, directo a tu carpeta.",
-    demoUrl: "https://localhost:8765/",
+    demoUrl: "https://192.168.1.94:8765/",
     repoUrl: "https://github.com/superdandi/descarga-studio",
     preview: "/vizcoso-tools/previews/descarga-studio.png",
     previewAlt: "Captura de Descarga Studio con su interfaz cyberpunk",
     tags: ["Descarga", "Audio", "Local/LAN"],
     accent: "magenta",
     localOnly: true,
-    note: "Herramienta local del estudio (LAN). No es un servicio público · uso personal/estudio.",
+    note: "Disponible solo dentro de la red local del estudio · uso personal/estudio.",
   },
 ];

@@ -16,6 +16,11 @@ Una página estática que reúne las herramientas web desarrolladas en Vizcoso p
   Demo: https://superdandi.github.io/vizcoso-rider/ · Repo: https://github.com/superdandi/vizcoso-rider
 - **Oscilate** — osciloscopio web para visualizar audio en tiempo real.  
   Demo: https://superdandi.github.io/oscilate/ · Repo: https://github.com/superdandi/oscilate
+- **Descarga Studio** — audio MP3 320k (YouTube/Spotify) y video (YouTube) para el estudio.  
+  Repo: https://github.com/superdandi/descarga-studio  
+  *Solo LAN:* la tarjeta aparece únicamente cuando el visitante puede alcanzar
+  `https://192.168.1.94:8765/api/health` (ver `RED.md` en descarga-studio para instalar la CA
+  local y reservar la IP). Desde fuera de la red no se muestra.
 
 ## Stack
 
