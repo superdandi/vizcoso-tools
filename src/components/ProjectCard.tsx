@@ -104,18 +104,23 @@ export default function ProjectCard({ project }: { project: Project }) {
               a.button
             )}
           >
-            <span aria-hidden="true">↗</span> Abrir app
+            <span aria-hidden="true">↗</span> {project.localOnly ? "Abrir (local)" : "Abrir app"}
           </a>
           <a
             href={project.repoUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded border border-[#2a2a4a] px-5 py-2.5 font-heading text-xs font-bold uppercase tracking-[0.14em] text-[#c8c8d8] transition hover:border-[#8888aa] hover:text-white"
+            className="inline-flex items-center gap-2 rounded border border-[#2a2a4a] px-5 py-2.5 font-heading text-xs font-bold uppercase tracking-[0.14em] text-[#d4d4e4] transition hover:border-[#8888aa] hover:text-white"
           >
             <GitHubIcon />
             GitHub
           </a>
         </div>
+        {project.note ? (
+          <p className="mt-4 font-mono text-[11px] leading-relaxed tracking-[0.04em] text-[#b0b0c4]">
+            {project.note}
+          </p>
+        ) : null}
       </div>
     </article>
   );

@@ -10,6 +10,8 @@ export type Project = {
   previewAlt: string;
   tags: string[];
   accent: "magenta" | "cyan" | "amber";
+  localOnly?: boolean;
+  note?: string;
 };
 
 export const projects: Project[] = [
@@ -54,5 +56,21 @@ export const projects: Project[] = [
     previewAlt: "Captura de Oscilate mostrando el osciloscopio en acción",
     tags: ["Osciloscopio", "Web app", "Gratis"],
     accent: "amber",
+  },
+  {
+    name: "Descarga Studio",
+    slug: "descarga-studio",
+    version: "v0.1",
+    tagline: "Audio del estudio, sin anuncios ni vueltas.",
+    description:
+      "Baja audio en MP3 320 kbps desde YouTube o Spotify, o video de YouTube con la calidad que elijas. Con metadata, carátula y varios enlaces a la vez, directo a tu carpeta.",
+    demoUrl: "https://localhost:8765/",
+    repoUrl: "https://github.com/superdandi/descarga-studio",
+    preview: "/vizcoso-tools/previews/descarga-studio.png",
+    previewAlt: "Captura de Descarga Studio con su interfaz cyberpunk",
+    tags: ["Descarga", "Audio", "Local/LAN"],
+    accent: "magenta",
+    localOnly: true,
+    note: "Herramienta local del estudio (LAN). No es un servicio público · uso personal/estudio.",
   },
 ];
